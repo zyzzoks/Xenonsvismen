@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XENONSVIS — Password Manager</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#090812;color:white}
+nav{height:80px;padding:0 9%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#0d0b18}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#a477ff}
+nav a{color:#aaa;text-decoration:none}
+nav a:hover{color:white}
+.hero{min-height:620px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:50px 20px;background:radial-gradient(ellipse at 50% 35%,#512b8255,transparent 65%)}
+.tag{color:#b99aff;border:1px solid #7444b5;border-radius:30px;padding:9px 17px;font-size:12px;letter-spacing:2px;margin-bottom:25px}
+h1{font-size:clamp(50px,9vw,90px);font-weight:900;letter-spacing:-4px}
+h1 span{color:#a477ff}
+.hero p{color:#aaa;max-width:570px;line-height:1.8;margin:22px auto 30px}
+.btn{display:inline-block;background:#9462ef;color:white;text-decoration:none;padding:17px 30px;border-radius:10px;font-weight:bold;transition:.2s;border:0;cursor:pointer;font-size:15px}
+.btn:hover{background:#aa83ff;transform:translateY(-3px)}
+.version{color:#777;font-size:12px;margin-top:17px}
+section{padding:80px 9%}
+.title{text-align:center;font-size:35px;margin-bottom:15px}
+.subtitle{text-align:center;color:#888;margin-bottom:45px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.feature{background:#12101f;border:1px solid #ffffff12;border-radius:16px;padding:27px}
+.feature .icon{font-size:27px;margin-bottom:20px}
+.feature h3{margin-bottom:12px}
+.feature p{color:#999;font-size:14px;line-height:1.7}
+.preview{background:#0e0c18;text-align:center}
+.window{max-width:700px;margin:40px auto 0;background:#151222;border:1px solid #62428e;border-radius:16px;overflow:hidden;text-align:left;box-shadow:0 20px 70px #0008}
+.window-head{padding:17px 20px;background:#1d1830;color:#c9b2ff;font-weight:bold}
+.window-content{padding:25px}
+.fake-row{padding:17px;background:#211b31;border-radius:9px;margin:10px 0;color:#bbb}
+.fake-row span{float:right;color:#9c78e8}
+.download{text-align:center;background:radial-gradient(ellipse at 50% 50%,#38205a55,transparent 70%)}
+.download p{color:#999;margin:18px auto 28px;max-width:500px;line-height:1.7}
+footer{padding:30px 9%;text-align:center;color:#666;border-top:1px solid #ffffff12;font-size:13px}
+@media(max-width:600px){nav{padding:0 5%}section{padding:65px 6%}}
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">XENON<span>SVIS</span></div>
+    <a href="https://zyzzoks.github.io/Xenonsvis/">← Main website</a>
+</nav>
+
+<header class="hero">
+    <div class="tag">PASSWORD MANAGER</div>
+    <h1>XENON<span>SVIS</span></h1>
+    <p>Your passwords. Organized in one place. Discover XENONSVIS, a desktop password manager designed for convenient password management.</p>
+
+    <a class="btn" href="installer.exe" download="XENONSVIS-Installer.exe">
+        ↓ Download for Windows
+    </a>
+
+    <div class="version">Windows • Installer • EXE</div>
+</header>
+
+<section>
+    <h2 class="title">Your Password Manager</h2>
+    <p class="subtitle">Tools designed for password organization.</p>
+
+    <div class="features">
+        <article class="feature">
+            <div class="icon">🔐</div>
+            <h3>Password Storage</h3>
+            <p>Keep your saved login information organized in one application.</p>
+        </article>
+
+        <article class="feature">
+            <div class="icon">🔎</div>
+            <h3>Quick Search</h3>
+            <p>Find saved entries without manually browsing through everything.</p>
+        </article>
+
+        <article class="feature">
+            <div class="icon">🖥️</div>
+            <h3>Desktop App</h3>
+            <p>Use XENONSVIS directly on your Windows computer.</p>
+        </article>
+
+        <article class="feature">
+            <div class="icon">✨</div>
+            <h3>Simple Interface</h3>
+            <p>A modern interface focused on making password management easier.</p>
+        </article>
+    </div>
+</section>
+
+<section class="preview">
+    <h2 class="title">Application Preview</h2>
+    <p class="subtitle">A look at the XENONSVIS desktop experience.</p>
+
+    <div class="window">
+        <div class="window-head">🔐 XENONSVIS</div>
+        <div class="window-content">
+            <div class="fake-row">My accounts <span>••••••••</span></div>
+            <div class="fake-row">Website login <span>••••••••</span></div>
+            <div class="fake-row">Personal account <span>••••••••</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="download">
+    <h2 class="title">Ready to get started?</h2>
+    <p>Download XENONSVIS for Windows and start organizing your passwords.</p>
+    <a class="btn" href="installer.exe" download="XENONSVIS-Installer.exe">
+        ↓ Download XENONSVIS
+    </a>
+</section>
+
+<footer>
+    © 2026 XENONSVIS. All rights reserved.
+</footer>
+
+</body>
+</html>
